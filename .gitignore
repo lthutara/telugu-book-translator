@@ -1,0 +1,11 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Translated output
+alice_chapter1_telugu.txt
